@@ -36,7 +36,6 @@ An AI coworker does more than chat: it researches, writes, reviews code, organis
 | [Lumina](https://github.com/Bino5150/lumina) | Local-first desktop AI agent with persistent memory, 90 built-in tools and 14 LLM backends, built for consumer hardware. |
 | [CoWork OS](https://github.com/CoWork-OS/CoWork-OS) | Free open-source desktop AI agent for files, documents, browser and inbox work, with approvals before risky actions and local models via Ollama. |
 | [RongxinAI](https://github.com/rongxinzy/RongxinAI) | Open-source desktop AI agent with a built-in free model and local GGUF models via llama.cpp, dispatching tasks from chat apps. |
-
 | [Interpreter Workstation](https://github.com/openinterpreter/interpreter-workstation) | Open-source desktop AI workspace built on Open Interpreter, with your choice of cloud or local model and no account required. |
 
 ## Personal Agents and Harnesses
