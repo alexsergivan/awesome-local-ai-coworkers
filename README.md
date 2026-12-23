@@ -69,8 +69,8 @@ An AI coworker does more than chat: it researches, writes, reviews code, organis
 | [Kortix](https://github.com/kortix-ai/CompanyOS) | Open-source operating system for the AI-native company, keeping agent skills, memory and connectors in one git repo. |
 | [OpenBot](https://github.com/CopilotKit/OpenBot) | Self-hostable AI coworker workspace from CopilotKit where each Bot gets its own computer, browser and files, with approvals. 
 | [Roppo](https://github.com/pythc/agent-hub) | Free open-source Apache-2.0 local-first workspace where one router coordinates independent agent workers in git worktrees, with persistent conversations and an embedded browser |
-| [Pi Roam](https://github.com/earendil-works/pi) | Free open-source MIT agentic operating system in public alpha that runs on your own machine and lets several people build and run agent apps together 
-| [kwant](https://github.com/alexsergivan/kwant) | Open-source (AGPL-3.0), self-hosted team of AI agents in one Rust binary, where bots share chats, hand work to each other with @mentions, run scheduled routines and ask before risky steps. |from a browser |
+| [Pi Roam](https://github.com/earendil-works/pi) | Free open-source MIT agentic operating system in public alpha that runs on your own machine and lets several people build and run agent apps together from a browser |
+| [kwant](https://github.com/alexsergivan/kwant) | Open-source (AGPL-3.0), self-hosted team of AI agents in one Rust binary, where bots share chats, hand work to each other with @mentions, run scheduled routines and ask before risky steps. |
 
 ## Related Lists
 
