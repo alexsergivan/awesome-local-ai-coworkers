@@ -1,6 +1,6 @@
 # Awesome Local AI Coworkers - Desktop AI Coworkers That Run on Your Machine
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-39-blue.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-40-blue.svg)](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers)
 
 A curated list of 39 local AI coworker tools - OpenWorker, Claude Cowork, Kuse Cowork, Rowboat, Eigent and more desktop AI coworkers that run on your own machine and do real work across your files and apps. Every entry verified.
 
